@@ -1,6 +1,5 @@
 
 
-```markdown
 # INVISTIS Crypto Pipeline 🚀
 
 Real-time Data Engineering platform for crypto portfolio management built for INVISTIS by DATA NEXT.
